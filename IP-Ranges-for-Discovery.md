@@ -4,6 +4,7 @@ I am going to use a very generic scenario to illustrate. **Company ABC** has one
 
 Their Range is **10.0.0.0/16**. This is **65,534** usable IP Address. Or at least, broken out this way it appears there is 65,534 available IPs but there is not. Let’s look at an [online IP Calculator](http://jodies.de/ipcalc) to see. 
 ![](https://github.com/dmohrCS/DevInstance/blob/master/iprange1.jpg)
+
 Wow. That is a lot of... stuff. Let’s break down what we care about and ignore the rest:
 ![](https://github.com/dmohrCS/DevInstance/blob/master/iprange2.jpg)
 
