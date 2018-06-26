@@ -3,9 +3,9 @@
 I am going to use a very generic scenario to illustrate. **Company ABC** has one location with a few buildings. They are a relatively small company and have a single, “[summary](https://www.google.com/search?rlz=1C1ASUM_enUS774US774&ei=xpAuWv-JNqWUjwS2x7CABg&q=summary+ip+range&oq=summary+ip+range&gs_l=psy-ab.3..33i160k1.108202.110720.0.110855.16.16.0.0.0.0.148.1591.1j13.14.0..2..0...1.1.64.psy-ab..2.14.1589...0j35i39k1j0i67k1j0i131k1j0i20i264k1j0i131i20i264k1j0i22i30k1j0i22i10i30k1j33i22i29i30k1.0.oZ09Gk_XBu0)”, IP Range. 
 
 Their Range is **10.0.0.0/16**. This is **65,534** usable IP Address. Or at least, broken out this way it appears there is 65,534 available IPs but there is not. Let’s look at an [online IP Calculator](http://jodies.de/ipcalc) to see. 
-
+![](https://github.com/dmohrCS/DevInstance/blob/master/iprange1.jpg)
 Wow. That is a lot of... stuff. Let’s break down what we care about and ignore the rest:
-
+![](https://github.com/dmohrCS/DevInstance/blob/master/iprange2.jpg)
 
 Our Network IP Range is 10.0.0.0/16 which is 10.0.0.0 – 10.0.255.255 (65,536 IPs). The first and last IP of each range are unusable. They are the [Network and Broadcast](https://www.google.com/search?q=Network+and+Broadcast+addresses&rlz=1C1ASUM_enUS774US774&oq=Network+and+Broadcast+addresses) addresses. The only thing you need to understand about those is you do not want to run discovery against Network and Broadcast addresses and the range looks more like 10.0.0.1 – 10.0.255.254.
 
